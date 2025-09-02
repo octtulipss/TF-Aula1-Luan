@@ -70,7 +70,7 @@ document.addEventListener("DOMContentLoaded", async () => {
             const liParentElement = currentTargetElement.parentElement;
             liParentElement.remove();
         });
-
+//a
     
         liElement.append(" ", buttonDeleteElement);
 
